@@ -57,7 +57,8 @@ geo_encoded_df = pd.DataFrame(geo_encoded, columns=onehot_encoder_geo.get_featur
 
 # Combine encoded columns
 input_data = pd.concat([input_data.reset_index(drop=True), geo_encoded_df], axis=1)
-
+#to arrange according to columns
+input_data = input_data[scaler.feature_names_in_]
 
 # Scale input data
 input_data_scaled = scaler.transform(input_data)
