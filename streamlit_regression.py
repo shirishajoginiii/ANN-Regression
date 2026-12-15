@@ -28,7 +28,7 @@ gender = st.selectbox('gender',label_encoder_gender.classes_)
 age = st.slider('Age', 18, 92)
 balance = st.number_input('Balance', min_value=0.0)
 credit_score = st.number_input('Credit Score', min_value=300, max_value=900)
-existed = st.selectbox('churn',[0,1])
+exited = st.selectbox('churn',[0,1])
 tenure = st.slider('tenure', 0, 10)
 num_of_products = st.slider(' Products_number', 1, 4)
 has_cr_card = st.selectbox('Credit_card', [0, 1])
@@ -44,7 +44,7 @@ input_data = pd.DataFrame({
         'NumOfProducts': [num_of_products],
         'HasCrCard': [has_cr_card],
         'IsActiveMember': [is_active_member],
-        'exited':['existed']
+        'exited':[exited]
     })
 
     
